@@ -1,0 +1,47 @@
+Nội dung của trang hồ sơ. Chép chữ từ đây vào index.html, không đổi câu chữ.
+Các dòng trong ngoặc đơn là ghi chú cho bạn, không đưa vào trang.
+
+Tên trang trên tab: Hồ sơ của An Nhiên
+
+Khúc An Nhiên
+
+Sinh viên năm nhất ngành Công nghệ thông tin. Mình đang tìm nhóm làm bài tập lớn của học kỳ I.
+
+Giới thiệu
+Mình thích những trang web gọn, đọc được trên điện thoại. Học kỳ này mình tập dựng trang bằng HTML, chưa dùng CSS.
+Ngoài giờ học, mình vẽ sơ đồ ghi chép bài và chạy bộ quanh sân ký túc xá.
+
+Kỹ năng
+
+Kỹ năng chuyên môn
+Dựng trang HTML có cấu trúc chuẩn
+Vẽ bản thiết kế giao diện
+Soạn thảo văn bản và làm bảng tính
+
+Kỹ năng làm việc
+Ghi chép bằng sơ đồ
+Thuyết trình trước lớp
+Làm việc nhóm ba đến năm người
+
+Dự án nhỏ
+
+Bản thiết kế ứng dụng nhắc lịch học
+Bài cuối môn thiết kế giao diện: năm màn hình cho điện thoại.
+
+Trang hồ sơ cá nhân
+Chính là trang này, viết bằng HTML ở buổi thực hành đầu tiên.
+
+Học vấn
+(bảng của mục này nằm ở chặng 5 trong hướng dẫn)
+
+Liên hệ
+Mình nhận góp ý về trang này qua hai địa chỉ dưới đây.
+(chữ bấm và địa chỉ đích của hai liên kết nằm ở chặng 4 trong hướng dẫn)
+
+(Phần Nâng cao, tùy chọn)
+
+Lời thầy dặn
+Thầy dạy tin học ở trường cũ viết vào sổ lưu bút của mình:
+Trang nào cũng phải đọc được trên chiếc điện thoại nhỏ nhất trong lớp.
+
+Cập nhật lần cuối: tháng 11 năm 2026.
