@@ -1,47 +1,28 @@
-Nội dung của trang hồ sơ. Chép chữ từ đây vào index.html, không đổi câu chữ.
+Nội dung của trang. Chép chữ từ đây vào index.html, không đổi câu chữ.
 Các dòng trong ngoặc đơn là ghi chú cho bạn, không đưa vào trang.
 
-Tên trang trên tab: Hồ sơ của An Nhiên
+Tên trang trên tab: Góc Máy Sạch
 
-Khúc An Nhiên
+Góc Máy Sạch
 
-Sinh viên năm nhất ngành Công nghệ thông tin. Mình đang tìm nhóm làm bài tập lớn của học kỳ I.
+(ảnh images/may-tinh.png đặt ở đây)
 
-Giới thiệu
-Mình thích những trang web gọn, đọc được trên điện thoại. Học kỳ này mình tập dựng trang bằng HTML, chưa dùng CSS.
-Ngoài giờ học, mình vẽ sơ đồ ghi chép bài và chạy bộ quanh sân ký túc xá.
+Nhóm ba sinh viên nhận vệ sinh máy tính xách tay tại phòng sinh hoạt chung tầng 1, ký túc xá khu B. Nhóm chỉ nhận máy vào tối thứ Ba và tối thứ Năm.
 
-Kỹ năng
+Bảng giá dịch vụ
+(bảng giá trong đề)
 
-Kỹ năng chuyên môn
-Dựng trang HTML có cấu trúc chuẩn
-Vẽ bản thiết kế giao diện
-Soạn thảo văn bản và làm bảng tính
+Đặt lịch
 
-Kỹ năng làm việc
-Ghi chép bằng sơ đồ
-Thuyết trình trước lớp
-Làm việc nhóm ba đến năm người
+Cần chuẩn bị
+Sạc của máy
+Mật khẩu mở máy, nếu có đặt
 
-Dự án nhỏ
-
-Bản thiết kế ứng dụng nhắc lịch học
-Bài cuối môn thiết kế giao diện: năm màn hình cho điện thoại.
-
-Trang hồ sơ cá nhân
-Chính là trang này, viết bằng HTML ở buổi thực hành đầu tiên.
-
-Học vấn
-(bảng của mục này nằm ở chặng 5 trong hướng dẫn)
+Các bước
+Chọn dịch vụ trong bảng giá.
+Điền phiếu đặt lịch trước ít nhất một ngày.
+Mang máy tới đúng giờ ghi trên phiếu.
 
 Liên hệ
-Mình nhận góp ý về trang này qua hai địa chỉ dưới đây.
-(chữ bấm và địa chỉ đích của hai liên kết nằm ở chặng 4 trong hướng dẫn)
-
-(Phần Nâng cao, tùy chọn)
-
-Lời thầy dặn
-Thầy dạy tin học ở trường cũ viết vào sổ lưu bút của mình:
-Trang nào cũng phải đọc được trên chiếc điện thoại nhỏ nhất trong lớp.
-
-Cập nhật lần cuối: tháng 11 năm 2026.
+Mở phiếu đặt lịch
+(địa chỉ đích: https://example.com/goc-may-sach/phieu-dat-lich)
